@@ -16,8 +16,8 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://github.com/earendil-works/pi/releases/download/v1.6.0/pi-linux-x64.tar.gz
-        sha256: ef77dbe4379b3bdeb425a1e1b862fa3c915c255000dfe4965c98eee96a5765d1
+        url: https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz
+        sha256: 42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a
         x-checker-data:
           type: json
           url: https://api.github.com/repos/earendil-works/pi/releases/latest
@@ -26,8 +26,8 @@ modules:
       - type: archive
         only-arches:
           - aarch64
-        url: https://github.com/earendil-works/pi/releases/download/v1.6.0/pi-linux-arm64.tar.gz
-        sha256: 5404547b9739be596d50ae7142c52535899e8e7dd37a7bace9be593e0355b468
+        url: https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-arm64.tar.gz
+        sha256: cd209cfc90fb94fb4b00ccd785a8d64a4a154f924e52f88febeb6cf36d5c9a24
         x-checker-data:
           type: json
           url: https://api.github.com/repos/earendil-works/pi/releases/latest
