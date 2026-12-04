@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://www.schemastore.org/flatpak-manifest.json
+id: io.github.kardbord.tool.godot
+default-branch: stable
+runtime: io.github.kardbord.dev
+runtime-version: stable
+sdk: org.freedesktop.Sdk//25.08
+build-extension: true
+separate-locales: false
+modules:
+  - name: godot
+    buildsystem: simple
+    build-commands:
+      # Each arch's zip contains a single executable named per architecture
+      # (Godot_v4.7.2-stable_linux.x86_64 / .arm64); only one is fetched.
+      - install -Dm755 Godot_v*-stable_linux.*64 ${FLATPAK_DEST}/bin/godot
+    sources:
+      - type: archive
+        only-arches: [x86_64]
+        url: https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+        sha256: cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/godotengine/godot/releases/latest
+          version-query: '.tag_name | sub("-stable$"; "")'
+          url-query: '.assets[] | select(.name | test("^Godot_v[0-9.]+-stable_linux\\.x86_64\\.zip$")) | .browser_download_url'
+      - type: archive
+        only-arches: [aarch64]
+        url: https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.arm64.zip
+        sha256: 5dd0d86405cf7e8adf79fb6377b38ba682a2846cb378ffe5364f38c01ad29b9d
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/godotengine/godot/releases/latest
+          version-query: '.tag_name | sub("-stable$"; "")'
+          url-query: '.assets[] | select(.name | test("^Godot_v[0-9.]+-stable_linux\\.arm64\\.zip$")) | .browser_download_url'
