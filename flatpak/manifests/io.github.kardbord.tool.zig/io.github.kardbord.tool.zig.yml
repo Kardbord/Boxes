@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://www.schemastore.org/flatpak-manifest.json
+id: io.github.kardbord.tool.zig
+default-branch: stable
+runtime: io.github.kardbord.dev
+runtime-version: stable
+sdk: org.freedesktop.Sdk//25.08
+build-extension: true
+separate-locales: false
+modules:
+  - name: zig
+    buildsystem: simple
+    build-commands:
+      # zig resolves its `lib/` directory next to the executable, so the whole
+      # extracted tree (zig, lib/, doc/, LICENSE, README.md) must be installed
+      # together under bin/ to keep them as siblings.
+      - mkdir -p ${FLATPAK_DEST}/bin
+      - cp -a ./* ${FLATPAK_DEST}/bin/
+    sources:
+      - type: archive
+        only-arches:
+          - x86_64
+        url: https://ziglang.org/download/0.17.1/zig-x86_64-linux-0.17.1.tar.xz
+        sha256: 3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a
+        x-checker-data:
+          type: json
+          url: https://codeberg.org/api/v1/repos/ziglang/zig/tags
+          version-query: .[0].name | sub("^v"; "")
+          url-query: '"https://ziglang.org/download/\(.[0].name | sub("^v"; ""))/zig-x86_64-linux-\(.[0].name | sub("^v"; "")).tar.xz"'
+      - type: archive
+        only-arches:
+          - aarch64
+        url: https://ziglang.org/download/0.17.1/zig-aarch64-linux-0.17.1.tar.xz
+        sha256: a1546d5646eb184437918d6635ca6b762a0e889eac09cef720ee7a1ed3fe7795
+        x-checker-data:
+          type: json
+          url: https://codeberg.org/api/v1/repos/ziglang/zig/tags
+          version-query: .[0].name | sub("^v"; "")
+          url-query: '"https://ziglang.org/download/\(.[0].name | sub("^v"; ""))/zig-aarch64-linux-\(.[0].name | sub("^v"; "")).tar.xz"'
