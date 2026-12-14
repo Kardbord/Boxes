@@ -16,8 +16,8 @@ modules:
         all install
     sources:
       - type: archive
-        url: https://github.com/git/git/archive/refs/tags/v2.98.0-rc0.tar.gz
-        sha256: 30fa867a4c368c9f4f8ef82a94a5627f716a9bb8d8df0e8711dd35e23194f1f3
+        url: https://github.com/git/git/archive/refs/tags/v2.98.0-rc2.tar.gz
+        sha256: 3f0fb01aace89c93aaf99df40bfb220b5fd0798508cf8eaa381998e9335718ef
         x-checker-data:
           type: json
           url: https://api.github.com/repos/git/git/tags

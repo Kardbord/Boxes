@@ -19,8 +19,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz
-        sha256: f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9
+          https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-gnu.tar.gz
+        sha256: 0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab
         x-checker-data:
           type: json
           url: https://api.github.com/repos/astral-sh/uv/releases/latest
@@ -31,8 +31,8 @@ modules:
         only-arches:
           - aarch64
         url: 
-          https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-unknown-linux-gnu.tar.gz
-        sha256: 0fde2c32458c8679c6abfd391a99a3c313527d777859ac2331aa9882bff0aa9e
+          https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-gnu.tar.gz
+        sha256: 9c7ffc5ef480251577f6388ef1c09b5d717a61df5b23bdbd03ebf63ee9102767
         x-checker-data:
           type: json
           url: https://api.github.com/repos/astral-sh/uv/releases/latest
