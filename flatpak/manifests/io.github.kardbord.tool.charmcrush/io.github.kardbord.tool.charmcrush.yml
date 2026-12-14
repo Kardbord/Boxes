@@ -15,8 +15,8 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://github.com/charmbracelet/crush/releases/download/v0.105.0/crush_0.105.0_Linux_x86_64.tar.gz
-        sha256: 6ead7a88f2e947213ce80e4cbd3fe39bfabf30de28c1244d81ac05bd38f2e1ad
+        url: https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_x86_64.tar.gz
+        sha256: 0f4b5c737e080a6d85dacc7b947523198732b543c89d98b686bf7a1d5dabb99e
         x-checker-data:
           type: json
           url: https://api.github.com/repos/charmbracelet/crush/releases/latest
@@ -25,8 +25,8 @@ modules:
       - type: archive
         only-arches:
           - aarch64
-        url: https://github.com/charmbracelet/crush/releases/download/v0.105.0/crush_0.105.0_Linux_arm64.tar.gz
-        sha256: 3c722c66f374e6fe73c5ecea315eccb261e5ac1e61248fe5c8b583fb8e5292a9
+        url: https://github.com/charmbracelet/crush/releases/download/v1.0.0/crush_1.0.0_Linux_arm64.tar.gz
+        sha256: 5fa575b79f7546bf6a953b3077effd2026c30825ade12c0dfc67150eeff9ab3e
         x-checker-data:
           type: json
           url: https://api.github.com/repos/charmbracelet/crush/releases/latest

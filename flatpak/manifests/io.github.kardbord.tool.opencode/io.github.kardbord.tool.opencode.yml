@@ -18,8 +18,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-x64.tar.gz
-        sha256: 51a439e5522d4dd05c2ac8e97cf3cfddeffdc3d4116f644acb901741d940fdff
+          https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-linux-x64.tar.gz
+        sha256: 44fb9fb3de611c98ea42a1f5b5fc016952044f69afafd392b86f867b64291def
         strip-components: 0
         x-checker-data:
           type: json
@@ -30,8 +30,8 @@ modules:
         only-arches:
           - aarch64
         url: 
-          https://github.com/anomalyco/opencode/releases/download/v2.4.5/opencode-linux-arm64.tar.gz
-        sha256: d9728b00903624972871c9c19d5c66a1851f8499d532c93666acf5a465454a5e
+          https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-linux-arm64.tar.gz
+        sha256: 6afc1b953127381518082622e338aec53d4f11f4840d99c3123e3b8845f23372
         strip-components: 0
         x-checker-data:
           type: json
