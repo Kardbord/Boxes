@@ -4,16 +4,34 @@ id: io.github.kardbord.tool.ruby4
 default-branch: stable
 runtime: io.github.kardbord.dev
 runtime-version: stable
-sdk: org.freedesktop.Sdk//25.08
+sdk: org.freedesktop.Sdk//26.08
 build-extension: true
 separate-locales: false
 
 modules:
-  - name: ruby4
+  - name: libyaml
     buildsystem: simple
     build-commands:
+      - ./bootstrap
       - ./configure --prefix=${FLATPAK_DEST}
-      - make  -j ${FLATPAK_BUILDER_N_JOBS}
+      - make -j ${FLATPAK_BUILDER_N_JOBS}
+      - make install
+    sources:
+      - type: git
+        url: https://github.com/yaml/libyaml.git
+        tag: '0.2.7'
+        x-checker-data:
+          type: git
+          tag-pattern: '^([\d.]+)$'
+
+  - name: ruby4
+    buildsystem: simple
+    build-options:
+      env:
+        PKG_CONFIG_PATH: ${FLATPAK_DEST}/lib/pkgconfig:/usr/lib/pkgconfig:/usr/share/pkgconfig
+    build-commands:
+      - ./configure --prefix=${FLATPAK_DEST} --with-libyaml-dir=${FLATPAK_DEST} --disable-install-doc
+      - make -j ${FLATPAK_BUILDER_N_JOBS}
       - make install
     sources:
       - type: archive

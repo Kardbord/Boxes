@@ -3,8 +3,8 @@
 id: io.github.kardbord.dev
 default-branch: stable
 runtime: org.freedesktop.Sdk
-runtime-version: '25.08'
-sdk: org.freedesktop.Sdk//25.08
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk//26.08
 command: activate-kardbord-env
 
 add-extensions:
