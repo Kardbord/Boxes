@@ -15,8 +15,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-linux-x64
-        sha256: db61442cb892ff15771242432255121a56adc16f8204dbe0f4fd8dc042e36d14
+        url: https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-linux-x64
+        sha256: 22128f20eaf1b28b6970877548485120ce33061d40ef842622f4d532785d0b4e
         x-checker-data:
           type: json
           url: https://api.github.com/repos/can1357/oh-my-pi/releases/latest
@@ -25,8 +25,8 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/can1357/oh-my-pi/releases/download/v19.8.6/omp-linux-arm64
-        sha256: f10129bb10f23627e532d045ea83163c5e6d02ed6d9c2579377f43488cc2f1db
+        url: https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-linux-arm64
+        sha256: e5138fbdd53e5c2a2111fe041ee80d3ab764aa31f79322c5c3f5caf97c2cc933
         x-checker-data:
           type: json
           url: https://api.github.com/repos/can1357/oh-my-pi/releases/latest
